@@ -13,6 +13,12 @@ export default defineConfig({
       title: 'bmc4j',
       description:
         'Bounded model checking verification for Kotlin and Java.',
+      logo: {
+        // The wordmark already contains "bmc4j", so it replaces the title text.
+        src: './src/assets/logo.svg',
+        replacesTitle: true,
+      },
+      favicon: '/favicon.svg',
       social: [
         {
           icon: 'github',
@@ -23,7 +29,11 @@ export default defineConfig({
       sidebar: [
         {
           label: 'Start here',
-          items: [{ label: 'Introduction', slug: 'index' }],
+          items: [
+            { label: 'Introduction', slug: 'index' },
+            { label: 'How it works', slug: 'how-it-works' },
+            { label: 'Your First Proofs', slug: 'first-proofs' },
+          ],
         },
       ],
     }),
