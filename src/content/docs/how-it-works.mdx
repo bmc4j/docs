@@ -28,7 +28,7 @@ From the `@BmcProof` you write to the verdict you get back:
 <Steps>
 1. **Load the bytecode** — the real compiled classes, not the source.
 2. **Substitute** — external or heavy code is replaced by a model or havoc'd, so the solver only sees what matters.
-3. **Unwind** loops and recursion to the bound.
+3. **Unwind** loops and recursion to the bound (auto-discovered by default, or one you pin).
 4. **Translate** the bytecode and your `check` into one logical formula.
 5. **Solve** — the SAT solver searches for an input that breaks it.
 6. **Report** the verdict: Verified, Refuted with the counterexample, or Unknown.
