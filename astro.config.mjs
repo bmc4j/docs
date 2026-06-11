@@ -35,6 +35,7 @@ export default defineConfig({
             { label: 'Your First Proofs', slug: 'first-proofs' },
           ],
         },
+        { label: 'Examples', slug: 'examples' },
       ],
     }),
   ],

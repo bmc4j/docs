@@ -1,0 +1,46 @@
+---
+title: Examples
+description: Runnable bmc4j projects — feature demos, real algorithms, and real-world libraries.
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Working bmc4j projects you can clone, read, and run — every `@BmcProof` in them is checked by the engine, not just illustrative.
+
+## Feature modules
+
+<LinkCard
+  title="Example modules (bmc4j repo)"
+  description="Topic-organised @BmcProof modules — fundamentals, language features, the standard library, contracts, and integrations. The guided tour of what bmc4j can do."
+  href="https://github.com/bmc4j/bmc4j/tree/main/examples"
+/>
+
+## Real algorithms
+
+<CardGrid>
+  <LinkCard
+    title="TheAlgorithms — Java"
+    description="bmc4j proofs over vendored TheAlgorithms/Java sources — proving (and refuting) real algorithm implementations."
+    href="https://github.com/bmc4j/bmc4j-proofs-the-algorithms-java"
+  />
+  <LinkCard
+    title="TheAlgorithms — Kotlin"
+    description="The same, over vendored TheAlgorithms/Kotlin algorithms."
+    href="https://github.com/bmc4j/bmc4j-proofs-the-algorithms-kotlin"
+  />
+</CardGrid>
+
+## Real-world code
+
+<CardGrid>
+  <LinkCard
+    title="kotlinx.collections.immutable"
+    description="Proving a third-party Kotlin library's functions as shipped — no source changes, just the published artifact."
+    href="https://github.com/bmc4j/bmc4j-proofs-kotlinx-immutable"
+  />
+  <LinkCard
+    title="Full domain example"
+    description="A complete domain model proved end-to-end with bmc4j."
+    href="https://github.com/bmc4j/full-domain-example"
+  />
+</CardGrid>
