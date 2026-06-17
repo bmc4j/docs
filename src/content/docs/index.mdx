@@ -6,7 +6,7 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
 ## What is bmc4j?
 
-bmc4j is a bounded model checker software verification tool built on top of JBMC. You write your proofs as easy to digest tests and run them like any other test.
+bmc4j is a bounded model checker software verification tool built on top of JBMC. You write your proofs as JUnit tests and execute them the same way:
 
 
 ```kotlin
@@ -68,7 +68,7 @@ See https://github.com/bmc4j/bmc4j/blob/main/README.md
   }
   ```
 
-  How do you turn this into a proof? You can't! Instead you bound the model to a fixed set of iterations to do a bounded proof, so an unwinding of 4 would collapse into:
+  Writing a proof for that is hard - Instead you bound the model to a fixed set of iterations to do a bounded proof, so an unwinding of 4 would collapse into:
   ```kotlin
     doThing();
     doThing();
